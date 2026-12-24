@@ -55,7 +55,7 @@ void deleteKey(int *a, int *n)
     for (i = pos; i < *n - 1; i++)
         a[i] = a[i + 1];
 
-    (*n)++;
+    
     (*n)--;
 }
 
