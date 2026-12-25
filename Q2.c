@@ -130,24 +130,20 @@ int main()
                 scanf("%d%d", &pos, &value);
 
                 if (pos < 1 || pos > n + 1)
-                {
                     printf("Invalid position\n");
-                    display(a, n);
-                    break;
-                }
-
-                temp = (int *)realloc(a, (n + 1) * sizeof(int));
+                else
+                {
+                    temp = realloc(a, (n + 1) * sizeof(int));
 
                 if (temp == NULL)
-                {
                     printf("Memory allocation failed\n");
-                    display(a, n);
-                    break;
+                else
+                {
+                    a = temp;
+                    insertPos(a, &n, pos, value);
+                 }
                 }
-
-                a = temp;
-
-                insertPos(a, &n, pos, value);
+                
                 display(a, n);
                 break;
 
