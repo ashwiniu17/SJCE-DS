@@ -159,7 +159,7 @@ void searchPos()
         printf("Invalid position\n");
     else
         printf("Element = %d\n", temp->data);
-}
+} 
 
 int main()
 {
